@@ -114,19 +114,19 @@ Compared with maintaining browser sessions, extensions, or automation scripts, a
 
 ### Monthly Rental
 
-- `5 USD / account / month`
+- `3 USD / account / month`
 - Best for quick validation, fast launch, and gradual scaling by account count
 
 ### Private Deployment
 
-- `5000 USD`
+- `2000 USD`
 - Binary delivery
 - Each update: `+100 USD`
 - Best for customers that want control over deployment, data flow, and operational stability
 
 ### Source Code Purchase
 
-- `15000 USD`
+- `10000 USD`
 - Full source-code delivery
 - Clear architecture, suitable for teams with engineering capability to maintain, customize, and operate long term
 
