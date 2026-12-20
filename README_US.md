@@ -22,7 +22,7 @@ Self-host on your own servers, or connect to your business systems via API.
 
 <br />
 
-<img src="./assets/hero-web.webp" width="90%" alt="Line Next desktop web client demo screenshot" />
+<img src="./hero-web.webp" width="90%" alt="Line Next desktop web client demo screenshot" />
 
 <sub>Line Next Desktop Web Client · Demo Screenshot</sub>
 
