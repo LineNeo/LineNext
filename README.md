@@ -22,7 +22,7 @@
 
 <br />
 
-<img src="./assets/hero-web.webp" width="90%" alt="Line Next 桌面网页版演示截图" />
+<img src="./hero-web.webp" width="90%" alt="Line Next 桌面网页版演示截图" />
 
 <sub>Line Next 桌面网页版 · 演示截图</sub>
 
